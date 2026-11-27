@@ -1,0 +1,19 @@
+OKŁADZINA 3.0.0 — Kreator plansz okładek (Windows 11 x64)
+Autor: OGŚ
+
+JAK ZBUDOWAĆ I ZAINSTALOWAĆ:
+1. Rozpakuj tę paczkę ZIP do folderu C:\Users\walde\Okladzina (możesz nadpisać starsze pliki).
+2. Otwórz PowerShell wewnątrz tego folderu (prawy klik -> Otwórz w terminalu).
+3. Uruchom skrypt budujący:
+   powershell -ExecutionPolicy Bypass -File .\buduj_okladzina.ps1
+4. Po zakończeniu:
+   - Instalator Windows 11: Installer\OKLADZINA_3.0.0_Setup.exe
+   - Wersja portable: bin\Release\net8.0-windows\win-x64\publish\Okladzina.exe
+
+CO NOWEGO W 3.0.0:
+- Nowe układy: Podium TOP 3 + reszta (ze złotym/srebrnym/brązowym wyróżnieniem) oraz Podsumowanie Roku (12 miesięcy: Styczeń–Grudzień).
+- Efekt półki na płyty pod każdym rzędem okładek.
+- Nowe źródła online: Gry (Steam HD 600x900) oraz Filmy i Seriale (iTunes).
+- Eksport Social Pack (1-klik): zapisuje naraz Kwadrat (1080x1080), Story (1080x1920), Full HD (1920x1080) i listę TXT.
+- Pamięć ustawień między sesjami (język, motyw, styl, stopka, nick Last.fm) oraz własna półka ulubionych okładek.
+- Tarcza Bezpieczeństwa OGŚ (offline): weryfikacja magic bytes obrazów, audio i projektów + raport w pasku statusu.
